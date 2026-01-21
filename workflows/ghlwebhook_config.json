@@ -1,0 +1,4 @@
+{
+    "event": "contact.created",
+    "target_url": "https://yourdomain.com/webhook/ghl"
+}

@@ -1,0 +1,19 @@
+{
+    "nodes": [
+        {
+            "name": "Wenhook Entry",
+            "type": "n8n-nodes-base.webhook",
+            "parameters": {
+                "path": "voice-flow",
+                "httpMethod": "POST"
+            }
+        },
+        {
+            "name": "Log Retell Data",
+            "type": "n8n-nodes-base.function",
+            "parameters": {
+                "functionCode": "return [{ json: { message: 'Received voice input', input: $json }}];"
+            }
+        }
+    ]
+}
